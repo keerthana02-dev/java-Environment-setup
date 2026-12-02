@@ -65,7 +65,6 @@ To configure the `JAVA_HOME` environment variable for Java development on Window
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/02d8ed8c-075a-41d0-bd7d-b8ce640ebdec" />
 
 
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/06f77e33-c099-49de-8fed-eb557a67e2f5" />
 
 
 
